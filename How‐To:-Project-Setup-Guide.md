@@ -1,6 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Seasonal RPG Jam</h1>
 <h2>Setup</h2>
 <h3>1. Install the tools</h3>
 <ul>
